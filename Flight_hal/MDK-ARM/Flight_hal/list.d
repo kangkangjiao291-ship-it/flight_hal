@@ -1,0 +1,12 @@
+flight_hal\list.o: freertos\list.c
+flight_hal\list.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stdlib.h
+flight_hal\list.o: ./freertos/include/FreeRTOS.h
+flight_hal\list.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stddef.h
+flight_hal\list.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stdint.h
+flight_hal\list.o: ./freertos/FreeRTOSConfig.h
+flight_hal\list.o: ./freertos/include/projdefs.h
+flight_hal\list.o: ./freertos/include/portable.h
+flight_hal\list.o: ./freertos/include/deprecated_definitions.h
+flight_hal\list.o: ./freertos/portablr/portmacro.h
+flight_hal\list.o: ./freertos/include/mpu_wrappers.h
+flight_hal\list.o: ./freertos/include/list.h

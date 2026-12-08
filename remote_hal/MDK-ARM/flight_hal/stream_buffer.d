@@ -1,0 +1,14 @@
+flight_hal\stream_buffer.o: freertos\stream_buffer.c
+flight_hal\stream_buffer.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stdint.h
+flight_hal\stream_buffer.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\string.h
+flight_hal\stream_buffer.o: ./freertos/include/FreeRTOS.h
+flight_hal\stream_buffer.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stddef.h
+flight_hal\stream_buffer.o: ./freertos/FreeRTOSConfig.h
+flight_hal\stream_buffer.o: ./freertos/include/projdefs.h
+flight_hal\stream_buffer.o: ./freertos/include/portable.h
+flight_hal\stream_buffer.o: ./freertos/include/deprecated_definitions.h
+flight_hal\stream_buffer.o: ./freertos/portablr/portmacro.h
+flight_hal\stream_buffer.o: ./freertos/include/mpu_wrappers.h
+flight_hal\stream_buffer.o: ./freertos/include/task.h
+flight_hal\stream_buffer.o: ./freertos/include/list.h
+flight_hal\stream_buffer.o: ./freertos/include/stream_buffer.h

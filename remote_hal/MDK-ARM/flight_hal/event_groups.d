@@ -1,0 +1,15 @@
+flight_hal\event_groups.o: freertos\event_groups.c
+flight_hal\event_groups.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stdlib.h
+flight_hal\event_groups.o: ./freertos/include/FreeRTOS.h
+flight_hal\event_groups.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stddef.h
+flight_hal\event_groups.o: C:\soft\keil\keilcore\ARM\ARMCC\Bin\..\include\stdint.h
+flight_hal\event_groups.o: ./freertos/FreeRTOSConfig.h
+flight_hal\event_groups.o: ./freertos/include/projdefs.h
+flight_hal\event_groups.o: ./freertos/include/portable.h
+flight_hal\event_groups.o: ./freertos/include/deprecated_definitions.h
+flight_hal\event_groups.o: ./freertos/portablr/portmacro.h
+flight_hal\event_groups.o: ./freertos/include/mpu_wrappers.h
+flight_hal\event_groups.o: ./freertos/include/task.h
+flight_hal\event_groups.o: ./freertos/include/list.h
+flight_hal\event_groups.o: ./freertos/include/timers.h
+flight_hal\event_groups.o: ./freertos/include/event_groups.h
